@@ -1,0 +1,6 @@
+body{margin:0;font-family:Arial;background:#0f172a;color:#fff}
+.screen{max-width:600px;margin:20px auto;padding:20px;background:#111827;border-radius:12px}
+.hidden{display:none}
+input,select,button{width:100%;padding:10px;margin:6px 0}
+.btn{background:#2563eb;color:#fff;border:none;border-radius:8px}
+.primary{background:#22c55e}

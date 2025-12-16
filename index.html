@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BZM — Card Store</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-database-compat.js"></script>
+</head>
+<body>
+<header class="top">
+  <h1 id="app-title">BZM</h1>
+  <select id="lang-select">
+    <option value="en">English</option>
+    <option value="ar">العربية</option>
+    <option value="fr">Français</option>
+    <option value="es">Español</option>
+    <option value="de">Deutsch</option>
+    <option value="tr">Türkçe</option>
+    <option value="it">Italiano</option>
+    <option value="pt">Português</option>
+    <option value="pt-BR">Português (Brasil)</option>
+    <option value="ru">Русский</option>
+    <option value="id">Bahasa Indonesia</option>
+  </select>
+</header>
+
+<section id="auth-screen" class="screen">
+  <h2 id="txt-login"></h2>
+  <input id="login-email" type="email" placeholder="Email">
+  <input id="login-pass" type="password" placeholder="Password">
+  <button id="login-btn" class="btn"></button>
+  <hr>
+  <h3 id="txt-create"></h3>
+  <label id="txt-choose"></label>
+  <select id="selected-card"></select>
+  <input id="reg-name">
+  <input id="reg-email" type="email">
+  <input id="reg-pass" type="password">
+  <input id="reg-ref">
+  <button id="pay-btn" class="btn primary"></button>
+</section>
+
+<section id="user-screen" class="screen hidden">
+  <h2 id="txt-user-dashboard"></h2>
+  <p id="user-referrals"></p>
+  <p>Ref: <strong id="user-refcode"></strong></p>
+  <p id="user-price"></p>
+  <p id="user-bonus"></p>
+  <h3 id="txt-your-cards"></h3>
+  <div id="user-cards"></div>
+  <button id="request-bonus-btn" class="btn"></button>
+  <button id="logout-btn" class="btn"></button>
+</section>
+
+<section id="admin-screen" class="screen hidden">
+  <h2 id="txt-admin-panel"></h2>
+  <h3 id="txt-prices"></h3>
+  <input id="price-diamond" type="number">
+  <input id="price-gold" type="number">
+  <input id="price-silver" type="number">
+  <h3 id="txt-bonuses"></h3>
+  <input id="bonus-diamond" type="number">
+  <input id="bonus-gold" type="number">
+  <input id="bonus-silver" type="number">
+  <h3 id="txt-paypal"></h3>
+  <input id="paypal-diamond-url">
+  <input id="paypal-gold-url">
+  <input id="paypal-silver-url">
+  <button id="save-admin" class="btn primary"></button>
+  <button id="admin-logout" class="btn">Close Admin</button>
+</section>
+
+<footer><small id="txt-footer"></small></footer>
+<script src="app.js"></script>
+</body>
+</html>
